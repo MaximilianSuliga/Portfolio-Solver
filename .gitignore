@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+
+# Local secrets, personal holdings, downloaded data, and generated reports
+.env
+.env.*
+!.env.example
+config.local.*
+config/private/
+data/private/
+reports/
