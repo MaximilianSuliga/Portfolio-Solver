@@ -1,0 +1,20 @@
+# Demo only. Bounds are fractions of the final portfolio (0.60 = 60%).
+constraints:
+  default_asset_maximum: 1.00
+  # Overrides replace the default for the named asset.
+  asset_maximums:
+    Info_Tech: 0.60
+    MSCI_USA: 0.70
+
+  # Exact numeric exposure names from asset_groups.yaml, not tags.
+  category_bounds:
+    USA:
+      minimum: 0.50
+      maximum: 1.00
+    Crypto:
+      maximum: 0.10
+
+  # Permissions only. No relaxation is applied by the preview.
+  cascade_relaxation:
+    allow_asset_maximums: false
+    allow_category_maximums: false
