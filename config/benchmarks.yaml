@@ -1,0 +1,26 @@
+asset_selection:
+  enabled: true
+  select_top: 20
+
+  ranking:
+    method: percentile_composite #vs. by metric used for optimization
+
+    combination:
+      method: weighted_arithmetic_mean #vs. weighted_geometric_mean
+      normalize_weights: true
+
+    metrics:
+      sharpe_ratio:
+        enabled: true
+        weight: 0.40
+        direction: higher_is_better
+
+      calmar_ratio:
+        enabled: true
+        weight: 0.30
+        direction: higher_is_better
+
+      sterling_ratio:
+        enabled: true
+        weight: 0.30
+        direction: higher_is_better

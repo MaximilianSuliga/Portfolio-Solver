@@ -1,0 +1,4 @@
+benchmarks:
+  "70_30":
+    Info_Tech: {weight: 0.7}
+    MSCI_USA: {weight: 0.3}

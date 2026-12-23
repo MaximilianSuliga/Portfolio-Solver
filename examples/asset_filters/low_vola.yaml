@@ -1,0 +1,6 @@
+asset_filter:
+  enabled: true
+  expression:
+    field: groups.Low_Vola
+    op: ">="
+    value: 0.75

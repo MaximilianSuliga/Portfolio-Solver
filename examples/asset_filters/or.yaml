@@ -1,0 +1,11 @@
+asset_filter:
+  enabled: true
+  expression:
+    op: or
+    rules:
+      - field: groups.Low_Vola
+        op: ">="
+        value: 0.75
+      - field: tags.Asset_type
+        op: "!="
+        value: "Swaps"

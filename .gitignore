@@ -11,6 +11,10 @@ __pycache__/
 htmlcov/
 build/
 dist/
+.agents/
+skills-lock.json
+settings.json
+Plan/
 
 # Local secrets, personal holdings, downloaded data, and generated reports
 .env

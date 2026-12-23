@@ -1,0 +1,27 @@
+pydata_source:
+  provider: yahoo
+  start_date: "2015-12-01"
+  end_date: "2025-12-24"
+  frequency: monthly
+"01_2016":
+  start: "2015-12-01"
+  assets:
+    - name: Info_Tech
+      ticker: QDVE.DE
+      groups: {USA: 1, Low_Vola: 0}
+      tags: {location: USA, sector: Tech, management: passive, factor: "", Asset_type: Equity, Proxy: ""}
+    - name: MSCI_USA
+      ticker: XD9U.DE
+      groups: {USA: 1, Low_Vola: 0}
+      tags: {location: USA, sector: "", management: passive, factor: "", Asset_type: Equity, Proxy: ""}
+"12_2017":
+  start: "2017-11-01"
+  assets:
+    - name: MSCI_USA_Momentum
+      ticker: QDVA.DE
+      groups: {USA: 1, Low_Vola: 0}
+      tags: {location: USA, sector: "", management: passive, factor: Momentum, Asset_type: Equity, Proxy: ""}
+    - name: US_Discretionary
+      ticker: XUCD.L
+      groups: {USA: 1, Low_Vola: 0}
+      tags: {location: USA, sector: Discretionary, management: passive, factor: "", Asset_type: Equity, Proxy: ""}

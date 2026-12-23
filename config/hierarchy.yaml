@@ -1,0 +1,49 @@
+Hierarchy:
+  - location
+  - sector
+  - management
+  - factor
+  - alphabet
+
+
+location:
+  - USA
+  - World
+  - EM
+  - Asia
+  - China
+  - Japan
+  - Oceania
+  - Europe
+  - Africa
+  - Materials
+  - Gold
+  - Crypto
+  - Low_Vola
+
+sector:
+  - Tech
+  - Communication
+  - Digital Entertainment
+  - Discretionary
+  - Hydrogen
+  - Climate
+  - Financials
+  - Banks
+  - Insurance
+  - Defense
+  - Bonds
+
+management:
+  - active
+  - passive
+
+factor:
+  - Large Cap
+  - Mid Cap
+  - Small Cap
+  - Momentum
+  - Value
+  - Multi-Factor
+  - Dividend
+  - Volatility

@@ -1,0 +1,111 @@
+pydata_source:
+  provider: yahoo
+  start_date: '2015-12-01'
+  end_date: '2025-12-24'
+  frequency: monthly
+'12_2017':
+  start: '2017-11-01'
+  assets:
+  - name: MSCI_USA_Momentum
+    ticker: QDVA.DE
+    groups:
+      North_America: 1
+      USA: 1
+      World: 0
+      EM: 0
+      Latin_America: 0
+      Asia: 0
+      China: 0
+      Japan: 0
+      Oceania: 0
+      Europe: 0
+      Africa: 0
+      Materials: 0
+      Gold: 0
+      Crypto: 0
+      Low_Vola: 0
+    tags:
+      location: USA
+      sector: ''
+      management: passive
+      factor: ''
+      Asset_type: Equity
+      Proxy: ''
+  - name: US_Discretionary
+    ticker: XUCD.L
+    groups:
+      North_America: 1
+      USA: 1
+      World: 0
+      EM: 0
+      Latin_America: 0
+      Asia: 0
+      China: 0
+      Japan: 0
+      Oceania: 0
+      Europe: 0
+      Africa: 0
+      Materials: 0
+      Gold: 0
+      Crypto: 0
+      Low_Vola: 0
+    tags:
+      location: USA
+      sector: Discretionary
+      management: passive
+      factor: ''
+      Asset_type: Equity
+      Proxy: ''
+'01_2016':
+  start: '2015-12-01'
+  assets:
+  - name: Info_Tech
+    ticker: QDVE.DE
+    groups:
+      North_America: 1
+      USA: 1
+      World: 0
+      EM: 0
+      Latin_America: 0
+      Asia: 0
+      China: 0
+      Japan: 0
+      Oceania: 0
+      Europe: 0
+      Africa: 0
+      Materials: 0
+      Gold: 0
+      Crypto: 0
+      Low_Vola: 0
+    tags:
+      location: USA
+      sector: Tech
+      management: passive
+      factor: ''
+      Asset_type: Equity
+      Proxy: ''
+  - name: MSCI_USA
+    ticker: XD9U.DE
+    groups:
+      North_America: 1
+      USA: 1
+      World: 0
+      EM: 0
+      Latin_America: 0
+      Asia: 0
+      China: 0
+      Japan: 0
+      Oceania: 0
+      Europe: 0
+      Africa: 0
+      Materials: 0
+      Gold: 0
+      Crypto: 0
+      Low_Vola: 0
+    tags:
+      location: USA
+      sector: ''
+      management: passive
+      factor: ''
+      Asset_type: Equity
+      Proxy: ''

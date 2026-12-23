@@ -1,0 +1,11 @@
+overnight_deposit:
+  use_as_investable_asset: true
+  use_as_sharpe_risk_free_rate: true
+  rate_source: fixed
+  fixed_annual_rate: 2.00
+
+ecb_rates:
+  "1999-01-07": 2.00
+  "1999-01-10": 2.75
+  "2014-06-17": -0.10
+  "2026-06-17": 2.25

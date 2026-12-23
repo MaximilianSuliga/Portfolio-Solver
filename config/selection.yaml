@@ -1,0 +1,32 @@
+asset_selection:
+  enabled: true
+  select_top: 20
+  correlation_threshold: 0.9
+  max_drawdown_minimum: 0.01
+  std_bound: 0
+  return_bound: 0
+
+  ranking:
+    # percentile_composite vs. by metric used for optimization
+    method: percentile_composite 
+
+    combination:
+      # weighted_arithmetic_mean vs. weighted_geometric_mean
+      method: weighted_arithmetic_mean 
+      normalize_weights: true
+
+    metrics:
+      sharpe_ratio:
+        enabled: true
+        weight: 0.40
+        direction: higher_is_better
+
+      calmar_ratio:
+        enabled: true
+        weight: 0.30
+        direction: higher_is_better
+
+      sterling_ratio:
+        enabled: true
+        weight: 0.30
+        direction: higher_is_better

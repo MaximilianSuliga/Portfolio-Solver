@@ -1,0 +1,20 @@
+asset_selection:
+  enabled: true
+  select_top: 20
+  method: global_top_n
+  correlation_interpretation: positive
+  correlation_threshold: 0.90
+  performance_guards:
+    minimum_annualized_volatility: 0.0
+    minimum_cagr: 0.0
+    minimum_max_drawdown_magnitude: 0.01
+    minimum_average_drawdown_episode_max_magnitude: null
+  ranking:
+    method: percentile_composite
+    combination:
+      method: weighted_arithmetic_mean
+      normalize_weights: true
+    metrics:
+      sharpe_ratio: {enabled: true, weight: 0.40, direction: higher_is_better}
+      calmar_ratio: {enabled: true, weight: 0.30, direction: higher_is_better}
+      sterling_ratio: {enabled: true, weight: 0.30, direction: higher_is_better}

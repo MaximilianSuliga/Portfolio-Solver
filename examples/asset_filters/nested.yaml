@@ -1,0 +1,13 @@
+# Passive assets meeting the threshold, excluding two specified tag values.
+asset_filter:
+  enabled: true
+  expression:
+    op: and
+    rules:
+      - {field: tags.management, op: "==", value: passive}
+      - {field: groups.Low_Vola, op: ">=", value: 0.75}
+      - op: not
+        rule:
+          field: tags.Asset_type
+          op: in
+          values: ["Swaps", "Futures"]

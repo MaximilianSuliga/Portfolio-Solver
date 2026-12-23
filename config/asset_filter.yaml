@@ -1,0 +1,32 @@
+asset_filter:
+  enabled: false
+
+  expression:
+    op: and
+    rules:
+
+      - field: tags.management
+        op: "=="
+        value: "passive"
+
+      - field: groups.Crypto
+        op: "=="
+        value: 0
+
+      - op: or
+        rules:
+          - field: groups.USA
+            op: ">="
+            value: 0.50
+
+          - field: groups.Europe
+            op: ">="
+            value: 0.50
+
+      - op: not
+        rule:
+          field: tags.sector
+          op: in
+          values:
+            - Tech
+            - Banks
